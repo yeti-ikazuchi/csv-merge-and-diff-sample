@@ -1,0 +1,16 @@
+sku,change,field,before,after
+SKU-1012,added,,,
+SKU-1013,added,,,
+SKU-1000,removed,,,
+SKU-1001,changed,stock,287,142
+SKU-1002,changed,stock,101,79
+SKU-1003,changed,price,21.74,22.83
+SKU-1003,changed,stock,279,110
+SKU-1004,changed,stock,214,172
+SKU-1005,changed,stock,112,52
+SKU-1006,changed,stock,229,47
+SKU-1007,changed,stock,142,194
+SKU-1008,changed,stock,3,49
+SKU-1009,changed,stock,81,183
+SKU-1010,changed,stock,216,176
+SKU-1011,changed,stock,174,135
